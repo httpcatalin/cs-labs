@@ -1,5 +1,9 @@
 import random
 
+
+# 000000000000
+# 6117BA866527
+# FFFFFFFFFFFF
 SBOXES = [
     [
         [14, 4, 13, 1, 2, 15, 11, 8, 3, 10, 6, 12, 5, 9, 0, 7],
@@ -51,7 +55,10 @@ SBOXES = [
     ],
 ]
 HEX_DIGITS = "0123456789abcdefABCDEF"
-
+011001
+01 - row = 1
+1100 - column = 4 + 8 = 12
+1001
 
 def parse_bits(text):
     value = text.replace(" ", "")

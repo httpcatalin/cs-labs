@@ -1,0 +1,2 @@
+Laboratory work 5: PKI and digital signatures.
+Author: Bîtca Cătălin, FAF-242
